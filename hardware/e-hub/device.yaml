@@ -22,7 +22,7 @@ packages:
       update_interval: 5s
 
 esphome:
-  min_version: 2025.7.0
+  min_version: 2026.11.0
 
   project:
     name: "dudanov.e-hub"
@@ -35,6 +35,7 @@ esphome:
   devices:
     - id: ce102m_device
       name: "EnergoMera CE102M"
+      relation: via
       area_id: electrical_panel
 
 uart:

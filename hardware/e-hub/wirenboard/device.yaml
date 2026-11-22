@@ -1,10 +1,11 @@
 # MAP6S Device Configuration
 
 esphome:
-  min_version: 2025.7.0
+  min_version: 2026.11.0
   devices:
     - id: ${id}_device
       name: ${name}
+      relation: via
       area_id: ${area_id}
 
 modbus_controller:
