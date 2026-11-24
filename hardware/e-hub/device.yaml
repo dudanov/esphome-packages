@@ -17,7 +17,6 @@ packages:
       name: WirenBoard MAP6S
       area_id: electrical_panel
       family_id: map6s
-      signature_id: map6sG16
       address: 68
       update_interval: 5s
 

@@ -3,7 +3,6 @@ packages:
     file: template.yaml
     vars:
       id: ${id}
-      signature_id: ${signature_id}
       sw_id: fw
       name: Firmware
       address: 250
@@ -14,7 +13,6 @@ packages:
     file: template.yaml
     vars:
       id: ${id}
-      signature_id: ${signature_id}
       sw_id: bootloader
       name: Bootloader
       address: 330
