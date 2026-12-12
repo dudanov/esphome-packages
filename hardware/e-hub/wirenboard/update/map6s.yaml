@@ -13,7 +13,7 @@ packages:
     file: template.yaml
     vars:
       id: ${id}
-      sw_id: bootloader
+      sw_id: boot
       name: Bootloader
       address: 330
       register_type: holding
