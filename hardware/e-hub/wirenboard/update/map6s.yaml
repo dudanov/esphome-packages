@@ -34,4 +34,4 @@ text_sensor:
     on_value:
       then:
         - script.execute: ${id}_fetch_fw_version
-        - script.execute: ${id}_fetch_bootloader_version
+        - script.execute: ${id}_fetch_boot_version
